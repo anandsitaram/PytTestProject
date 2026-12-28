@@ -1,3 +1,6 @@
+import pytest
+
+
 class TestThird:
 
 
@@ -18,3 +21,18 @@ class TestThird:
         assert users == users1
         assert users["BS"] == 45
         print("The test arrays")
+
+    def test_string(self):
+        name="anand"
+        assert name == "anand"
+        assert name.upper() == "ANAND"
+        assert name.startswith("an")
+        assert name.endswith("and")
+        print("The test string")
+
+    def test_float(self):
+        result=0.2
+        assert pytest.approx(result) == 0.2
+        result=result=0.1
+        assert pytest.approx(result) == 0.3
+        print("The test float")
